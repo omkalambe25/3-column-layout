@@ -23,9 +23,11 @@ A responsive 3-column preview card component built with semantic HTML and CSS Fl
 ## Screenshots
 
 - Desktop Screen Design
+
 - <img width="1518" height="717" alt="image" src="https://github.com/user-attachments/assets/42aa326b-2afc-49f3-ab37-a10326746779" />
 
 Mobile Screen Design
+
 <img width="690" height="807" alt="image" src="https://github.com/user-attachments/assets/41151691-efe5-4370-b717-713af31e5591" />
 ## Built With
 - I used nesting of <div> tags to create this layout. This helped me understand how we can create responsive layout using nested <div>.
